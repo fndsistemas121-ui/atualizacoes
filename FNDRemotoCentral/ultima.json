@@ -1,28 +1,28 @@
 {
  "formato": "FNDMAN1",
  "app": "FNDRemotoCentral",
- "versao": "0.20.92",
+ "versao": "0.20.93",
  "modo": "agora",
- "publicado_em": "2026-11-30T23:31:56.312Z",
- "arquivo": "FNDRemotoCentral_0.20.92.fndupd",
- "tamanho": 37792319,
- "sha256": "5109347fa2ce4ca6aca18c5c7b90698da840f26a7ffe223400b02c9cf4822a73",
- "assinatura": "Eo5zaeSO9y94xr6We5gNcgmRNBt80rMuQBCYI2wEp9qDvdx8Isgv/dD1Qr8/wf1ifPLTExg38BRshNQu4zmPBQ==",
+ "publicado_em": "2026-12-01T00:22:43.874Z",
+ "arquivo": "FNDRemotoCentral_0.20.93.fndupd",
+ "tamanho": 37813157,
+ "sha256": "e69b2ec59af8e3ebbc77c722962bb180e33f5bce3195e5f718cd263a17898bd6",
+ "assinatura": "QVS5q2UGQupWf/4lTEvcnTX/6OD9iE1H/v3gDIPhXFW80nhfj9Wze4T6447tLTNmSAQ4InxEb/Jiu0RjjGL4BQ==",
  "partes": [
   {
-   "arquivo": "FNDRemotoCentral_0.20.92.fndupd.p1",
+   "arquivo": "FNDRemotoCentral_0.20.93.fndupd.p1",
    "tamanho": 15728640,
-   "sha256": "a8a0069e36d3011f10cfcd988c77f4e905dcf32bf1bed40517f0b169969ea54d"
+   "sha256": "4c4321d1f91f1b1e0dd4dade7ac73d2accb87f5c7c540785ed315b06ffdfcdce"
   },
   {
-   "arquivo": "FNDRemotoCentral_0.20.92.fndupd.p2",
+   "arquivo": "FNDRemotoCentral_0.20.93.fndupd.p2",
    "tamanho": 15728640,
-   "sha256": "c67b6e86cbdad6f8c3dc9eebc4519c233a8a49e30ac8b58becb687a91448b2d5"
+   "sha256": "af887307d5649acd559472c72c472a5cbe32c0c3e54194956340876c2e14b166"
   },
   {
-   "arquivo": "FNDRemotoCentral_0.20.92.fndupd.p3",
-   "tamanho": 6335039,
-   "sha256": "6d6939172157d2f66cf15c4610125e09486c21d6b4fe51dd7a9426d427a92fc7"
+   "arquivo": "FNDRemotoCentral_0.20.93.fndupd.p3",
+   "tamanho": 6355877,
+   "sha256": "6e122ab31563acdfae8d82a78b7b3f2ab5f125a00d78dea87d37bcc24f702993"
   }
  ]
 }
