@@ -1,11 +1,11 @@
 {
  "formato": "FNDMAN1",
  "app": "FNDOrcaJa",
- "versao": "1.0.3",
+ "versao": "1.0.4",
  "modo": "agora",
- "publicado_em": "2026-12-07T19:23:29.125Z",
- "arquivo": "FNDOrcaJa_1.0.3.fndupd",
- "tamanho": 1987788,
- "sha256": "b5dd74c8a19d1db0435b36003987cdf7d0d12189533e138d94c67263cb9a7702",
- "assinatura": "ppotca0oV+WcFyl59rF9CcK45yctpnSJiHXnj1iDprtwQCUIjQ2Qyb2U+jt/NERlI8IVDVA7svNXDcDh9lxJCQ=="
+ "publicado_em": "2026-12-07T19:38:50.865Z",
+ "arquivo": "FNDOrcaJa_1.0.4.fndupd",
+ "tamanho": 1990148,
+ "sha256": "094cefe6702f3bed583928cd073e3f629b4a4c537cead9e1635157e5c9f69113",
+ "assinatura": "skMUUhRjwcnZfbT7JgDaktwi/IV5bustGwYh6OECdO1mqzyRiAThtoQk1MisPOD1fE79hNzkYkLb4VpRqQjeBw=="
 }
