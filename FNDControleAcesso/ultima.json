@@ -1,11 +1,11 @@
 {
  "formato": "FNDMAN1",
  "app": "FNDControleAcesso",
- "versao": "1.7.20",
+ "versao": "1.7.21",
  "modo": "agora",
- "publicado_em": "2026-12-10T13:22:57.011Z",
- "arquivo": "FNDControleAcesso_1.7.20.fndupd",
- "tamanho": 4969879,
- "sha256": "4073a8b00b05ece199de097fd17c6db42e39f49a220c25eec06d9f0ab792e4e2",
- "assinatura": "TddgMcJFmDKJUnrhoRfzMk1XA3gMc7VHGUl3LM+6tmBdtpHyl/9YLv3vEKBdx1vjjpwYv5o2FUZ343cpiSyYCw=="
+ "publicado_em": "2026-12-10T20:26:54.226Z",
+ "arquivo": "FNDControleAcesso_1.7.21.fndupd",
+ "tamanho": 4968208,
+ "sha256": "c1b510aada2473afd24f141ed826f3d694793fcb38e5114b515e9575e01a55eb",
+ "assinatura": "dpKdnm1h6rt7MbNWsWNEb4X2jKEwb0VlhHrzef+m0Aq+rueV3Tu2c5zzDGxKXQZf2BCPDVdimiOA0CEif6f8Ag=="
 }
