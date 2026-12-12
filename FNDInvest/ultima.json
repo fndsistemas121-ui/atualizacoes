@@ -1,11 +1,11 @@
 {
  "formato": "FNDMAN1",
  "app": "FNDInvest",
- "versao": "1.11.9",
+ "versao": "1.11.10",
  "modo": "agora",
- "publicado_em": "2026-12-12T00:58:49.214Z",
- "arquivo": "FNDInvest_1.11.9.fndupd",
- "tamanho": 3148802,
- "sha256": "7589190005b5b4b27eecdcbaec8043b60263645ce50cf7ae18fc25eb2ddf93f4",
- "assinatura": "BOq3u8SiZj4hMFW8AnOaXozFrJ/Wa0RFP4gymD3a6EQoEs6/pvq802kt2VxP59ENFpprcsfofNmQckVx0cr+CA=="
+ "publicado_em": "2026-12-12T15:04:07.141Z",
+ "arquivo": "FNDInvest_1.11.10.fndupd",
+ "tamanho": 3151666,
+ "sha256": "f477fd2f92ab08cfd6e0fd8a4c938a18a151b7c9935a788164cda605ba2b20a4",
+ "assinatura": "0mi/DrlDQ6bfKhWdXS1BD+2vWwJiUvzKgdJyPNGiuM59pcUOXWdEzod7r7ok3TWAe1Yn7iUmvGgNEj3c9E1zDw=="
 }
