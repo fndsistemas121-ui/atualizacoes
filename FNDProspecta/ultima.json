@@ -1,11 +1,11 @@
 {
  "formato": "FNDMAN1",
  "app": "FNDProspecta",
- "versao": "1.0.2",
+ "versao": "1.1.0",
  "modo": "agora",
- "publicado_em": "2026-12-14T18:18:45.921Z",
- "arquivo": "FNDProspecta_1.0.2.fndupd",
- "tamanho": 1555167,
- "sha256": "1681cfb13f83c2e4b64a583397d408f1cff7d4ebe5efd8aea4980ea143358fe0",
- "assinatura": "Syf+9ayMHYyRi364VJBfqVTzgJlFDnqHm2OeB3HVPbaGqJhH+OaZnUr2s5/ZOV7yvxTd7vFOfx0VryMD9ZQJAQ=="
+ "publicado_em": "2026-12-17T01:49:56.019Z",
+ "arquivo": "FNDProspecta_1.1.0.fndupd",
+ "tamanho": 1596376,
+ "sha256": "ce4f37df7724237ec59a474f2322e5fbbcb2c5336966e1a7d7c751b7c749fe8c",
+ "assinatura": "cgzfIY1CNPm+Cgba78XXf3NCtephvHp3U16WBMGEgty70URgJgXsdUHBnDlZvnfx3aQUnRze2gr/qX0/+FQpDA=="
 }
