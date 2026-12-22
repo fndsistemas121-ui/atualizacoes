@@ -1,11 +1,11 @@
 {
  "formato": "FNDMAN1",
  "app": "FNDTrader",
- "versao": "1.0.7",
+ "versao": "1.0.8",
  "modo": "agora",
- "publicado_em": "2026-12-22T02:00:33.839Z",
- "arquivo": "FNDTrader_1.0.7.fndupd",
- "tamanho": 253970,
- "sha256": "0862327adfaa33894705d659ac20d2c7b46b60a644499c70f90666a95cdaf6bb",
- "assinatura": "c4uJmYk+X5Nt2MPoFBSUqhh1WOdMW9GAlz2TeUuqMFhpSZhZ5TfPyE8iWMdEETEGgTbTJT6Cw7oH62gBxNP9Bw=="
+ "publicado_em": "2026-12-22T02:20:03.104Z",
+ "arquivo": "FNDTrader_1.0.8.fndupd",
+ "tamanho": 256340,
+ "sha256": "624d84c57052bc4a153db7c72ea70954ec43e62846d6fcc7cbebe6b62de44e7c",
+ "assinatura": "Qx8Rvy27MeXp3PQDSRlHFWVj18xv/r44n4FrODNiXhmb1OUI1WygtizLXY14/ybRQ9JDm3/omNHsb1O27cLUCA=="
 }
