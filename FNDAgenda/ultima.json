@@ -1,11 +1,11 @@
 {
  "formato": "FNDMAN1",
  "app": "FNDAgenda",
- "versao": "1.2.2",
+ "versao": "1.6.0",
  "modo": "agora",
- "publicado_em": "2026-12-21T14:25:05.925Z",
- "arquivo": "FNDAgenda_1.2.2.fndupd",
- "tamanho": 1813951,
- "sha256": "392c486e55a2aa8c4b3ac96321dfa3c79149da8b368492b05bde8e0a1c265de9",
- "assinatura": "xd3ioAlpxfXGfzpfm9To7SkP5P6HB0gGyzF6IYU/txhIpc5PDpccdFvV7piFMYHJaTsmHSXlxYGFI018Y5xmAw=="
+ "publicado_em": "2026-12-23T01:25:22.117Z",
+ "arquivo": "FNDAgenda_1.6.0.fndupd",
+ "tamanho": 2107169,
+ "sha256": "152895f7c416b6664c6fb1cf61b4fd6a2b9cfa1588b964e41399e8af3b71b0e1",
+ "assinatura": "kN5kxubzq4BFLBAJ/Ii2mLW/R/e3/jjh2b6+a5EkG5++iosruvHiBMPYt1TrhYI72ZiPrZMC85arCn44xPL0Dw=="
 }
